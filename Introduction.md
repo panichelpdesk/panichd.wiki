@@ -1,4 +1,3 @@
-# Introduction
 ## Package origins
 At the beginnings of year 2017, we were looking for many weeks for a ticketing system that had both the features we needed and also to be able to install in our local server, our corporate and internal website. Also we were looking for Laravel 5 compatibility. Firstable, we did our first attempt with [Faveo helpdesk](https://github.com/ladybirdweb/faveo-helpdesk). It seemed a good solution at first glance. It has some advanced features, and the appearance is very good, but we quit it due to some problems configuring it.
 
