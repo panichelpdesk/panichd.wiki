@@ -7,4 +7,4 @@
 * [Incomplete features](/panichelpdesk/panichd/wiki/Incomplete-features)
 * Planned ones
 ## How to ...
-* contribute
+* Give some help: Please, read our [brief contributing file](/panichelpdesk/panichd/blob/master/CONTRIBUTING.md)!
