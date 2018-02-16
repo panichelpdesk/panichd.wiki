@@ -1,3 +1,11 @@
+## Table of contents
+* [User roles](#user-roles)
+* [Classification elements](#classification-elements)
+* [Ticket fields](#ticket-fields)
+* [Ticket list page](#ticket-list-page)
+    - [Filter panel](#filter-panel)
+* [New ticket form](#new-ticket-form)
+
 ## User roles
 - Member
 - Agent
