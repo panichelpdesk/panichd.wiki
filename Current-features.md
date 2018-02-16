@@ -37,7 +37,14 @@ On top of the page, just under the navigation menu, this panel contains lists an
   - Agent point of view: Any agent is able to switch his current user level, from agent to user and vice-versa:
     + As a agent: He will see all tickets in categories where he has agent permissions
     + As a user: He will see the tickets he created in categories where he has no agent permissions
-  - Calendar: Visible on new or active ticket lists
+  - Calendar: Visible on new or active ticket lists. When the "limit date" field is set in a ticket, it will be scheduled to that time and it may be found in one of the possible calendar filters:
+    - Expired
+    - For today
+    - For tomorrow
+    - For this week
+    - For this month
+    - Next 7 days
+    - Next 14 days
   - Year: Visible on complete ticket list only
   - Category
   - Agent
