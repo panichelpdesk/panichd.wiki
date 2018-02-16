@@ -1,6 +1,5 @@
-# Incomplete features
 The features below may be incomplete due to development status or because we already work with them in our corporate server and don't need to develop them completely.
-## Department notices (partially developed)
+## Department notices
 It deppends on a table structure that is not created by PanicHD. The package only holds department models and behaviour.
 
 You can assign -laravel auth- users to departments (table migration not included in PanicHD). Each made relation is understood as a "department user": An user account that is linked to the department. To do the trick, these "department users" may own each department email or distribution list email. When you create a ticket and you specify an owner wich is a "department user", there will happen two things that do the magic:
