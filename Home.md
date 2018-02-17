@@ -2,6 +2,7 @@
 * Introduction
   + [Package origins](/panichelpdesk/panichd/wiki/Introduction#package-origins)
   + [Our goals with Panic Help Desk](/panichelpdesk/panichd/wiki/Introduction#our-goals-for-our-ticketing-system)
+  + [Features inherited from Kordy/Ticketit](#features-inherited-from-kordyticketit)
 ## Features
 * [Current features in detail](/panichelpdesk/panichd/wiki/Current-features)
 * [Under development](/panichelpdesk/panichd/wiki/Under-development)
