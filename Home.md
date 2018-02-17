@@ -5,6 +5,7 @@
   + [Features inherited from Kordy/Ticketit](#features-inherited-from-kordyticketit)
 ## Features
 * [Current features in detail](/panichelpdesk/panichd/wiki/Current-features)
+* [Command line toolbox](/panichelpdesk/panichd/wiki/Command-line-toolbox)
 * [Under development](/panichelpdesk/panichd/wiki/Under-development)
 ## Contributors
 * To give a hand to this project, please read our [brief contributing file](https://github.com/panichelpdesk/panichd/blob/dev/CONTRIBUTING.md)!
