@@ -6,7 +6,7 @@
   * [Visible for agents and admins](#visible-for-agents-and-admins)
 * [Ticket list](#ticket-list)
     - [Filter panel](#filter-panel)
-* [New ticket form](#new-ticket-form)
+* [Create tickets](#create-tickets)
 
 ## User roles
 - "Member" is the name we use in PanicHD to designate any Laravel app registered user. They may create and view their own tickets
@@ -54,31 +54,55 @@ As well as the fields visible by any member, agents and admins may see:
 
 ## Ticket list
 It consist in three main blocks:
-* Navigation menu
+* [Navigation menu](#navigation-menu)
 * [Filter panel](#filter-panel)
 * [Ticket table](#ticket-table)
 
+A full screenshot with demo data:
+
+[[[https://raw.githubusercontent.com/panichelpdesk/panichd-wiki/master/screenshots/full_page/ticket_index_small.png]]](https://raw.githubusercontent.com/panichelpdesk/panichd-wiki/master/screenshots/full_page/ticket_index.png)
+
+#### Navigation menu
+
+[[https://raw.githubusercontent.com/panichelpdesk/panichd-wiki/master/screenshots/details/navigation.png]]
+
+It contains:
+* A navigation button for each ticket list. The "new tickets" button is visible for Agents and Admins only
+* Counters for each list. If the list is filtered, the counter is filtered and a filter icon is shown
+* The administration buttons 
+
 #### Filter panel
 On top of the page, just under the navigation menu, this panel contains lists and counters for every possible filtering criteria. It contains the following filters:
-  - Agent point of view: Any agent is able to switch his current user level, from agent to user and vice-versa:
+
+##### Agent point of view
+  - Any agent is able to switch his current user level, from agent to user and vice-versa:
     + As a agent: He will see all tickets in categories where he has agent permissions
     + As a user: He will see the tickets he created in categories where he has no agent permissions
-  - Calendar: Visible on new or active ticket lists. When the "limit date" field is set in a ticket, it will be scheduled to that time and it may be found in one of the possible calendar filters:
-    - Expired
-    - For today
-    - For tomorrow
-    - For this week
-    - For this month
-    - Next 7 days
-    - Next 14 days
-  - Year: Visible on complete ticket list only
-  - Category
-  - Agent
+
+##### Calendar
+  - Visible on new or active ticket lists. When the "limit date" field is set in a ticket, it will be scheduled to that time and it may be found in one of the possible calendar filters:
+
+[[https://raw.githubusercontent.com/panichelpdesk/panichd-wiki/master/screenshots/details/calendar_filter.png]]
+
+Besides these, it is possible to enable week and month filters and replace them with "next 7 days" and "next 14 days" filters by a configuration setting.
+
+##### Year
+  - Visible on complete ticket list only
+
+##### Category
+
+[[https://raw.githubusercontent.com/panichelpdesk/panichd-wiki/master/screenshots/details/category_filter.png]]
+
+##### Agent
+
+[[https://raw.githubusercontent.com/panichelpdesk/panichd-wiki/master/screenshots/details/agent_filter.png]]
 
 #### Ticket table
 * It is powered by [Yajra Datatables](https://github.com/yajra/laravel-datatables).
-* It is reloaded on the server side, so any column reordening will get recent ticket updates
+* It is configured by default to reload on the server side, so any column reordening will get recent ticket updates
 
-## New ticket form
+## Create tickets
 * Category level interaction: For any member that is an agent on some categories but not all of them, when selecting a category where he is agent, he will see all fields, but when he changes the category to another where he has not any role, the agent specific fields will hide
 * Form validation: Attachments are the Achilles heel on any html form, but here we solved it doing an AJAX form validation: Any field or attachment error will be specified inline, and if the form validated successfully, user will be redirected to ticket list. The same system is applied to comment form.
+
+[[[https://raw.githubusercontent.com/panichelpdesk/panichd-wiki/master/screenshots/full_page/new_agent_ticket_small.png]]](https://raw.githubusercontent.com/panichelpdesk/panichd-wiki/master/screenshots/full_page/new_agent_ticket.png)
