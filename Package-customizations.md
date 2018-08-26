@@ -1,4 +1,3 @@
-# Package customizations
 Plus these configurations, remember that within any Laravel 5 app, you can replace easily any of the publishable files of a package like PanicHD, as views, translations and assets.
 
 ## Custom Member model
