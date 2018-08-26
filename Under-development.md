@@ -1,4 +1,9 @@
 The features below may be incomplete due to development status or because we already work with them in our corporate server and don't need to develop them completely.
+## Departments ##
+Member departments are not yet configurable within PanicHD menues. If you want to use in PanicHD your Laravel app existing department list, you may:
+* Fill up "panichd_departments" table with your data or delete and replace it with a view of another table of yours, keeping needed fields for PanicHD
+* Enable departments in PanicHD by changing PanicHD "departments_feature" configuration setting in the menu configuration > other
+
 ## Department notices
 It deppends on a table structure that is not created by PanicHD. The package only holds department models and behaviour.
 
