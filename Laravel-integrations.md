@@ -2,7 +2,31 @@ The following are detailed procedures to do some **integrations of PanicHD in yo
 
 
 In this document:
+- [Create tickets from your Laravel app](#create-tickets-from-your-laravel-app)
 - [Custom Member model](#custom-member-model): Replace PanicHD's member model with a customized one.
+
+## Create tickets from your Laravel app
+In any Laravel file from which you want to create PanicHD tickets, you have only to add the following code lines:
+
+    // After the namespace of the file
+    use PanicHD\PanicHD\Models\Ticket;
+
+    // Whenever you need it
+    $ticket = new Ticket;
+    $ticket->subject = "Your ticket subject";
+    $ticket->save();
+
+As you can see, it's the same way as working with any other Model in a Laravel App. To have a piece of working code, you will have also to:
+- Define the values for all the other fields that belong to any ticket
+- Add your custom validation logic.
+
+If you also want to use PanicHD **email notifications** logic, you need these additional lines:
+
+    // After the namespace of the file
+    use PanicHD\PanicHD\Events\TicketCreated;
+
+    // After saving the ticket
+    event(new TicketCreated($ticket));
 
 ## Custom Member model
 Following these steps, you will be able to:
