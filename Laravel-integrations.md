@@ -1,4 +1,8 @@
-Plus these configurations, remember that within any Laravel 5 app, you can replace easily any of the publishable files of a package like PanicHD, as views, translations and assets.
+The following are detailed procedures to do some **integrations of PanicHD in your Laravel App**. Beyond them, remember that you can replace easily any of the publishable files (views, translations and assets) that come with this package with your custom versions. You would just have to read Laravel official docs for that.
+
+
+In this document:
+- [Custom Member model](#custom-member-model): Replace PanicHD's member model with a customized one.
 
 ## Custom Member model
 Following these steps, you will be able to:
@@ -17,12 +21,12 @@ Following these steps, you will be able to:
 File path: App\PanicHD\Member.php
 
     <?php
-    namespace App\PanicHD;
-    
-    use PanicHD\PanicHD\Models\Member as PanicHDMember;
-    
-    class Member extends PanicHDMember
-    {
-      // protected $table = "panichd_members";
-    }
+        namespace App\PanicHD;
+        
+        use PanicHD\PanicHD\Models\Member as PanicHDMember;
+        
+        class Member extends PanicHDMember
+        {
+            // protected $table = "panichd_members";
+        }
     ?>
