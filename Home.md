@@ -7,7 +7,7 @@
 * [Current features in detail](/panichelpdesk/panichd/wiki/Current-features)
 * [Command line toolbox](/panichelpdesk/panichd/wiki/Command-line-toolbox)
 * [Under development](/panichelpdesk/panichd/wiki/Under-development)
-## Customizations
-* [Custom Member model](https://github.com/panichelpdesk/panichd/wiki/Package-customizations#custom-member-model)
+## Laravel integrations
+* [Custom Member model](https://github.com/panichelpdesk/panichd/wiki/Laravel-integrations#custom-member-model)
 ## Contributors
 * To give a hand to this project, please read our [brief contributing file](https://github.com/panichelpdesk/panichd/blob/dev/CONTRIBUTING.md)!
