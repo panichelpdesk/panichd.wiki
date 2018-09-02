@@ -8,6 +8,7 @@
 * [Command line toolbox](/panichelpdesk/panichd/wiki/Command-line-toolbox)
 * [Under development](/panichelpdesk/panichd/wiki/Under-development)
 ## Laravel integrations
+* [Create tickets from Laravel app](https://github.com/panichelpdesk/panichd/wiki/Laravel-integrations#create-tickets-from-your-laravel-app)
 * [Custom Member model](https://github.com/panichelpdesk/panichd/wiki/Laravel-integrations#custom-member-model)
 ## Contributors
 * To give a hand to this project, please read our [brief contributing file](https://github.com/panichelpdesk/panichd/blob/dev/CONTRIBUTING.md)!
