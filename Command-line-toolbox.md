@@ -1,7 +1,10 @@
 ## Artisan commands
 
 #### panichd:demo-rollback
-Delete everything added by the Demo Seeder (categories, tickets, users, agents...) except priorities and statuses, that may be added before intentionally
+Deletes all demo content added by the Demo Seeder: Categories, tickets, users, agents.
+It will not delete:
+- Any category that doesn't have the "_Demo_" prefix.
+- Priorities and statuses. To delete them you will have to use [panichd:wipe-off-lists command](#panichdwipe-off-lists)
 
 #### panichd:wipe-off-lists
 It lets you delete all content from categories, priorities or statuses. Or all of them together.
