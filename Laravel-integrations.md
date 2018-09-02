@@ -4,6 +4,7 @@ The following are detailed procedures to do some **integrations of PanicHD in yo
 In this document:
 - [Create tickets from your Laravel app](#create-tickets-from-your-laravel-app)
 - [Custom Member model](#custom-member-model): Replace PanicHD's member model with a customized one.
+- [Use any PanicHD Configuration setting in any Laravel File](#use-any-panichd-configuration-setting-in-any-laravel-file)
 
 ## Create tickets from your Laravel app
 In any Laravel file from which you want to create PanicHD tickets, you have only to add the following code lines:
@@ -54,3 +55,18 @@ File path: App\PanicHD\Member.php
             // protected $table = "panichd_members";
         }
     ?>
+
+## Use any PanicHD Configuration setting in any Laravel File
+You can use any of the package configuration settings (the default ones or your custom's at top navigation > PanicHD > Configuration) in the package within any Laravel file using the PanicHD Setting model as the following example:
+
+    // After the namespace of the file
+    use PanicHD\PanicHD\Models\Setting;
+
+    // In that file
+    Setting::grab('desired_setting_slug');
+
+The **slug** is the setting name, where spaces are replaced with underscores.
+
+In any of the PanicHD views, you can also use the included instance **$setting** which allows you to directly load any setting like in this example:
+
+    {{ $setting->grab('admin_route') }}
