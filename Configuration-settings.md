@@ -3,7 +3,7 @@ PanicHD comes with a collection of configuration settings which you can edit to 
 If you're also interested on creating your own settings or how to use any of them (the default or your custom ones) inside your Laravel app, you can read [a dedicated wiki page for that](https://github.com/panichelpdesk/panichd/wiki/Laravel-integrations#use-any-panichd-configuration-setting-in-any-laravel-file).
 
 In this document:
-- [Essential settings](#essential-settings)
+- [Essential settings](#essential-settings) to set in your app
 
 ## Essential Settings
 These are the ones we consider the most important settings that anybody whom installs or configures PanicHD should know. 
