@@ -7,6 +7,7 @@
 * [Current features in detail](/panichelpdesk/panichd/wiki/Current-features)
 * [Command line toolbox](/panichelpdesk/panichd/wiki/Command-line-toolbox)
 * [Under development](/panichelpdesk/panichd/wiki/Under-development)
+* [Configuration settings](https://github.com/panichelpdesk/panichd/wiki/Configuration-settings)
 ## Laravel integrations
 * [Create tickets from Laravel app](https://github.com/panichelpdesk/panichd/wiki/Laravel-integrations#create-tickets-from-your-laravel-app)
 * [Custom Member model](https://github.com/panichelpdesk/panichd/wiki/Laravel-integrations#custom-member-model)
