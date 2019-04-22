@@ -11,6 +11,7 @@
 ## Laravel integrations
 * [Create tickets from Laravel app](https://github.com/panichelpdesk/panichd/wiki/Laravel-integrations#create-tickets-from-your-laravel-app)
 * [Custom Member model](https://github.com/panichelpdesk/panichd/wiki/Laravel-integrations#custom-member-model)
+* [Load list with specified filters](https://github.com/panichelpdesk/panichd/wiki/Laravel-integrations#load-list-with-specified-filters)
 * [Use any PanicHD Configuration setting in any Laravel File](https://github.com/panichelpdesk/panichd/wiki/Laravel-integrations/#use-any-panichd-configuration-setting-in-any-laravel-file)
 ## Contributors
 * To give a hand to this project, please read our [brief contributing file](https://github.com/panichelpdesk/panichd/blob/dev/CONTRIBUTING.md)!
