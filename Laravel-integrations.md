@@ -4,6 +4,7 @@ The following are detailed procedures to do some **integrations of PanicHD in yo
 In this document:
 - [Create tickets from your Laravel app](#create-tickets-from-your-laravel-app)
 - [Custom Member model](#custom-member-model): Replace PanicHD's member model with a customized one.
+- [Load list with specified filters](#load-list-with-specified-filters)
 - [Use any PanicHD Configuration setting in any Laravel File](#use-any-panichd-configuration-setting-in-any-laravel-file)
 
 ## Create tickets from your Laravel app
@@ -55,6 +56,26 @@ File path: App\PanicHD\Member.php
             // protected $table = "panichd_members";
         }
     ?>
+## Load list with specified filters
+You may open a ticket list setting several filters at the same time by url. For that, you can use the **/filterjust** URL, like in the following examples:
+* localhost/tickets/filterjust/agent/1 : Default list filtered with agent_id == 1
+* localhost/tickets/filterjust/owner/3/list/newest : Newest list wih owner_id == 3
+
+It does three actions:
+1. Removes any previous filter
+2. Applies all the filters set by URL
+3. Opens the specified ticket list or, if not specified, the active tickets list
+
+Available filters with valid values:
+* agent/member_id
+* calendar/['expired', 'today', 'tomorrow', 'week', 'month', 'within-7-days', 'within-14-days', 'not-scheduled']
+* category/category_id
+* list/['newest', 'active', 'complete']
+* owner/member_id
+* year/4_digit_number
+
+You may specify one or many of these filters at the same time. It doesn't care in which order you put them.
+
 
 ## Use any PanicHD Configuration setting in any Laravel File
 You can use any of the package configuration settings (the default ones or your custom's at top navigation > PanicHD > Configuration) in the package within any Laravel file using the PanicHD Setting model as the following example:
